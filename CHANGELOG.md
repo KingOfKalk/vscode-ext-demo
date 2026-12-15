@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.5](https://github.com/KingOfKalk/vscode-ext-demo/compare/v0.2.4...v0.2.5) (2026-12-15)
+
+
+### Chores
+
+* **deps:** bump actions/setup-node from 7.1.0 to 7.2.0 in /.github/actions/setup in the github-actions group across 1 directory ([#42](https://github.com/KingOfKalk/vscode-ext-demo/issues/42)) ([91004ef](https://github.com/KingOfKalk/vscode-ext-demo/commit/91004ef43f7967c387cd08fa7ef27bfbb56e734a))
+
 ## [0.2.4](https://github.com/KingOfKalk/vscode-ext-demo/compare/v0.2.3...v0.2.4) (2026-11-26)
 
 
